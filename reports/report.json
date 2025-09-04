@@ -1,0 +1,165 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "buy-vegetables-from-greenkart;buy-vegetables-and-verify-in-cart",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Buy vegetables and verify in cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4770829999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the GreenKart website",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I see the homepage with the correct title",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:9"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Vegetable"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Brocolli - 1 Kg"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Beetroot - 1 Kg"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Tomato - 1 Kg"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I add the following vegetables to the cart:",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I open the cart",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:24"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Vegetable"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Brocolli - 1 Kg"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Beetroot - 1 Kg"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Tomato - 1 Kg"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see the following vegetables in the cart:",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I proceed to checkout",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:35"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 829849299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "buy-vegetables-from-greenkart",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Buy vegetables from GreenKart",
+    "tags": [],
+    "uri": "features\\buy_vegetable.feature"
+  }
+]
