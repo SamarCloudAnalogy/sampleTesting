@@ -13,5 +13,6 @@ class CustomWorld {
     }
   }
 }
+// comment 
 
 setWorldConstructor(CustomWorld);
